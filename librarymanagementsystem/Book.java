@@ -40,7 +40,7 @@ class Book {
         this.price = price;
     }
 
-    // class constructor i.e. parameterized
+    // class constructor/ parameterized
     public Book(String title, String author, int bookId, double price) {
         // referencing for caller
         this.title = title;
@@ -49,7 +49,7 @@ class Book {
         this.price = price;
     }
 
-    // class method for computation / display
+    // class method for display
     public String dispBookInfo() {
         return ("Book Title: " + this.title + 
                 ", Author: " + this.author + 
