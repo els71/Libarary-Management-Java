@@ -5,7 +5,7 @@ class Book {
     String title;
     String author;
     int bookId;
-    double price;
+    boolean isAvailable;
 
     // class method for property (Getter/Setter)
     public String getTitle() {
@@ -32,28 +32,28 @@ class Book {
         this.bookId = bookId;
     }
 
-    public double getPrice() {
-        return price;
+    public boolean isAvailable() {
+        return isAvailable;
     }
 
-    public void setPrice(double price) {
-        this.price = price;
+    public void setAvailable(boolean isAvailable) {
+        this.isAvailable = isAvailable;
     }
 
-    // class constructor/ parameterized
-    public Book(String title, String author, int bookId, double price) {
+    // class constructor i.e. parameterized
+    public Book(String title, String author, int bookId, boolean isAvailable) {
         // referencing for caller
         this.title = title;
         this.author = author;
         this.bookId = bookId;
-        this.price = price;
+        this.isAvailable = isAvailable;
     }
 
-    // class method for display
+    // class method for computation / display
     public String dispBookInfo() {
-        return ("Book Title: " + this.title + 
-                ", Author: " + this.author + 
-                ", Book ID: " + this.bookId + 
-                ", Price: $" + this.price + ".");
+        return ("Book Title: " + this.title +
+                ", Author: " + this.author +
+                ", Book ID: " + this.bookId +
+                ", Available: " + this.isAvailable + ".");
     }
 }
