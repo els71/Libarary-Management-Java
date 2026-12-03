@@ -1,11 +1,12 @@
 package librarymanagementsystem;
 
+
 class Book {
     // field
     String title;
     String author;
     int bookId;
-    boolean isAvailable;
+    String status;
 
     // class method for property (Getter/Setter)
     public String getTitle() {
@@ -32,21 +33,21 @@ class Book {
         this.bookId = bookId;
     }
 
-    public boolean isAvailable() {
-        return isAvailable;
+    public String getStatus() {
+        return status;
     }
 
-    public void setAvailable(boolean isAvailable) {
-        this.isAvailable = isAvailable;
+    public void setStatus(String status) {
+        this.status = status;
     }
 
     // class constructor i.e. parameterized
-    public Book(String title, String author, int bookId, boolean isAvailable) {
+    public Book(String title, String author, int bookId, String status) {
         // referencing for caller
         this.title = title;
         this.author = author;
         this.bookId = bookId;
-        this.isAvailable = isAvailable;
+        this.status = status;
     }
 
     // class method for computation / display
@@ -54,6 +55,6 @@ class Book {
         return ("Book Title: " + this.title +
                 ", Author: " + this.author +
                 ", Book ID: " + this.bookId +
-                ", Available: " + this.isAvailable + ".");
+                ", Status: " + this.status + ".");
     }
 }
