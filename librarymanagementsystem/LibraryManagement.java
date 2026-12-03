@@ -4,7 +4,7 @@ package librarymanagementsystem;
 class LibraryManagement {
     public static void main(String[] args) {
         // object instantiation & calling the constructor
-        Book bk = new Book("Crime and Punishment", "Fyodor Dostoevsky", 101, 45.50);
+        Book bk = new Book("Java Programming", "James Gosling", 101, true);
 
         System.out.println(bk.dispBookInfo());
     }
